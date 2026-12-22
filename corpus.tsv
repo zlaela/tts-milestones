@@ -1,0 +1,5 @@
+id	text	listen_for
+S01	The blue train stopped at the station.	Missing words or clipped ending
+S02	Room 12 opens at 8:30.	Number and time normalization
+S03	Wait. Did you hear that?	Pause and question intonation
+S04	She packed the maps, closed the case, and walked toward the platform before the last train left.	Pacing and phrase boundaries
